@@ -1,0 +1,10 @@
+data/
+runs/
+.external/
+*.pt
+*.onnx
+*.engine
+__pycache__/
+.streamlit/
+tmp_*.py
+
